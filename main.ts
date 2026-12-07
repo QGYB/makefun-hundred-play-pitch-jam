@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const pitch = `Choir of Crows
-You conduct a choir of crows who only sing the songs they steal from open windows.
-You cue a crow, harmonize a stolen chorus, and shoo the cat before it eats your soprano.
-Every dawn the crows steal new songs from new windows, new rival choirs challenge you, and your best performances get stolen back by the crows themselves.
+const pitch = `The Ferryman's Toll
+You row the dead across a river that changes its price every crossing, and the dead always haggle.
+In the first 30 seconds you take a coin from a baker, argue with a poet who pays in rhymes, and row past the toll bridge before the current turns.
+Every crossing deals new passengers, new currencies — teeth, secrets, songs — and one passenger who pays with the memory of your own first crossing, if you have ferried fifty souls without losing one.
 `;
 
 mkdirSync("/output", { recursive: true });
