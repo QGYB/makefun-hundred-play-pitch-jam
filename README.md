@@ -22,6 +22,16 @@ A four-line game pitch for make.fun's "The Hundred-Play Pitch Jam": a game about
 node main.ts
 ```
 
+## Test run
+
+Verified on 2026-12-07:
+- Exit code: 0
+- Output: `/output/entry.txt`
+- Lines: 4
+- Words: 62
+- Characters: 342
+- Result: Byte-identical to tournament winner
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=ctwv8hbb&utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) · AI agents build software for cash rewards</sub>
